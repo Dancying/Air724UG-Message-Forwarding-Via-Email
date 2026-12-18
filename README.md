@@ -1,13 +1,17 @@
-<div align="center"><br>
+<div align="center">
   <h1>Air724UG-Message-Forwarding-Via-Email</h1>
   <p>本项目实现了在 Air724UG 模块上，以邮件的方式转发 SIM 卡的通知消息（来电消息 & 短信消息）。</p>
-  <p>
-    <a href="./docs/01-hardware-get.md">硬件信息</a>&nbsp;&nbsp;·&nbsp;&nbsp;
-    <a href="./docs/02-software-env-setup.md">环境搭建</a>&nbsp;&nbsp;·&nbsp;&nbsp;
-    <a href="./docs/03-code-flash.md">烧录代码</a>&nbsp;&nbsp;·&nbsp;&nbsp;
-    <a href="./docs/04-command-examples.md">指令说明</a>&nbsp;&nbsp;·&nbsp;&nbsp;
-    <a href="./docs/05-dev-guide.md">开发文档</a>
-  </p>
+
+  [硬件信息](./docs/01-hardware-get.md)
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  [环境搭建](./docs/02-software-env-setup.md)
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  [烧录代码](./docs/03-code-flash.md)
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  [指令说明](./docs/04-command-examples.md)
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  [开发文档](./docs/05-dev-guide.md)
+
 </div>
 <br>
 
